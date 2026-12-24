@@ -80,6 +80,7 @@ Tests need no model or server: `pip install pytest && python -m pytest`.
 
 - `srbench/`: data builders (`sft_data.py`, `replay_data.py`), training and evaluation (`lora_sft.py`), scoring and HTTP comparison (`compare.py`), script conversion (`translit.py`)
 - `results/lora/`: raw answers and scores for every Orao2 number above, plus the training logs
+- `results/compare/full/`: the first comparison of Orao2 with a larger general model (77 vs 88 of 101)
 - `docs/what-we-did.md`: the whole process as a walkthrough
 - `docs/lora-rehearsal.md`: the practice run on a 0.9B model, and the detailed tables
 

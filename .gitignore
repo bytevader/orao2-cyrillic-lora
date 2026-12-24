@@ -9,8 +9,12 @@ __pycache__/
 # model weights (the 60 MB adapter belongs on Hugging Face, not in git)
 *.safetensors
 
-# results: keep only the Orao2 LoRA runs quoted in the docs
+# results: keep only the runs quoted in the docs and slides
 results/*
+!results/compare/
+results/compare/*
+!results/compare/full/
+results/compare/full/report.html
 !results/lora/
 results/lora/*
 !results/lora/orao2_*/
