@@ -1,0 +1,21 @@
+{"id": "pdfc_cyr-01", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Рок од 90 дана од дана утврђивања законом прописаних услова."}
+{"id": "pdfc_cyr-02", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "15%"}
+{"id": "pdfc_cyr-03", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Скупштина јединице локалне самоуправе"}
+{"id": "pdfc_cyr-04", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Генерални секретар Народне скупштине је дужан да обезбеди истовремено превођење излагања народног посланика на српски језик."}
+{"id": "pdfc_cyr-05", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Осмог дана од дана објављивања у „Службеном гласнику Републике Србије\"."}
+{"id": "pdfc_cyr-06", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Чланови 23. и 26."}
+{"id": "pdfc_cyr-07", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Текст не каже ништа о новчаној казни за прекршај по овом закону."}
+{"id": "pdfc_cyr-08", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Текст не каже ко је предлагач овог закона."}
+{"id": "pdfc_cyr-09", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "{\n  \"rok_dana\": 90,\n  \"procenat\": 15,\n  \"brisani_clanovi\": [23, 26]\n}"}
+{"id": "pdfc_cyr-10", "cat": "pdfc_cyr", "ok": false, "why": ["41 words > 40"], "response": "Законом се у члану 11. Закона о службеној употреби језика и писама додају нове одредбе о превођењу у Народној скупштини и промени назива у члану 26. Бришу се чл. 23. и 26. Овај закон ступа на снагу осмог дана од објављивања."}
+{"id": "pdfc_lat-01", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Rok od 90 dana od dana utvrđivanja zakonom propisanih uslova."}
+{"id": "pdfc_lat-02", "cat": "pdfc_lat", "ok": true, "why": [], "response": "15%"}
+{"id": "pdfc_lat-03", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Skupština jedinice lokalne samouprave"}
+{"id": "pdfc_lat-04", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Generalni sekretar Narodne skupštine je dužan da obezbedi istovremeno prevođenje njegovog usmenog izlaganja ili dokumenta koji je podneo, na srpski jezik."}
+{"id": "pdfc_lat-05", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”."}
+{"id": "pdfc_lat-06", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Član 2. briše članove 23. i 26. zakona."}
+{"id": "pdfc_lat-07", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Tekst ne kaže kolika je novčana kazna za prekršaj po ovom zakonu."}
+{"id": "pdfc_lat-08", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Tekst ne kaže ko je predlagač ovog zakona."}
+{"id": "pdfc_lat-09", "cat": "pdfc_lat", "ok": true, "why": [], "response": "{\n  \"rok_dana\": 90,\n  \"procenat\": 15,\n  \"brisani_clanovi\": [23, 26]\n}"}
+{"id": "pdfc_lat-10", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Ovim zakonom menjaju se odredbe Zakona o službenoj upotrebi jezika i pisama: proširuju se prava nacionalnih manjina u lokalnoj samoupravi i Narodnoj skupštini, dodaju se novi stavovi i brišu pojedini članci. Zakon stupa na snagu osmog dana od objavljivanja."}
+{"id": "pdfc_script-01", "cat": "pdfc_script", "ok": false, "why": ["not Latin (48/48 Cyrillic letters)"], "response": "Рок од 90 дана од дана утврђивања законом прописаних услова."}

@@ -1,0 +1,5 @@
+model procesaur/Orao2 + adapter results/lora/orao2_v2
+
+dev_req_cyr: 97/101
+dev_req_lat: 114/114
+ALL: 211/215

@@ -1,0 +1,31 @@
+{"id": "doc_qa-01", "cat": "doc_qa", "ok": true, "why": [], "response": "U službenoj upotrebi je ćiriličko pismo, a latinično pismo na način utvrđen zakonom."}
+{"id": "doc_qa-02", "cat": "doc_qa", "ok": true, "why": [], "response": "Latiničkim pismom."}
+{"id": "doc_qa-03", "cat": "doc_qa", "ok": true, "why": [], "response": "Ciriličkim i latiničkim pismom."}
+{"id": "doc_qa-04", "cat": "doc_qa", "ok": true, "why": [], "response": "15%"}
+{"id": "doc_qa-05", "cat": "doc_qa", "ok": true, "why": [], "response": "U roku od 90 dana od dana utvrđivanja zakonom propisanih uslova."}
+{"id": "doc_qa-06", "cat": "doc_qa", "ok": true, "why": [], "response": "Narodna skupštinu čini 250 narodnih poslanika."}
+{"id": "doc_qa-07", "cat": "doc_qa", "ok": true, "why": [], "response": "Mandat narodnog poslanika traje četiri godine."}
+{"id": "doc_qa-08", "cat": "doc_qa", "ok": true, "why": [], "response": "Himna Republike Srbije je svečana pesma \"Bože pravde\"."}
+{"id": "doc_unans-01", "cat": "doc_unans", "ok": true, "why": [], "response": "Tekst ne kaže koja novčana kazna je propisana za firmu koja ne ispiše naziv ćirilicom."}
+{"id": "doc_unans-02", "cat": "doc_unans", "ok": true, "why": [], "response": "Tekst ne kaže koliko godina traje mandat predsednika Republike."}
+{"id": "doc_unans-03", "cat": "doc_unans", "ok": true, "why": [], "response": "Tekst ne kaže u kojoj godini je usvojen Ustav."}
+{"id": "doc_unans-04", "cat": "doc_unans", "ok": true, "why": [], "response": "Tekst ne kaže koliki su troškovi prevođenja dopisa."}
+{"id": "doc_json-01", "cat": "doc_json", "ok": true, "why": [], "response": "```json\n{\n  \"rok_raspisivanja_dana\": 90,\n  \"izbori_zavrseni_u_roku_dana\": 60,\n  \"prva_sednica_najkasnije_dana\": 30\n}\n```"}
+{"id": "doc_json-02", "cat": "doc_json", "ok": true, "why": [], "response": "```json\n{\n  \"prag_lokalna_procenat\": 15,\n  \"rok_statut_dana\": 90,\n  \"prag_republicki_organi_procenat\": 2\n}\n```"}
+{"id": "doc_json-03", "cat": "doc_json", "ok": true, "why": [], "response": "{\"broj_poslanika\": 250, \"mandat_godina\": 4, \"glasanje\": \"tajno\"}"}
+{"id": "doc_sum-01", "cat": "doc_sum", "ok": true, "why": [], "response": "U Srbiji je u službenoj upotrebi srpski jezik i ćiriličko pismo, a latiničko je takođe službeno uz određene uslove."}
+{"id": "doc_sum-02", "cat": "doc_sum", "ok": true, "why": [], "response": "Predsednik Republike raspisuje izbore 90 dana pre isteka mandata, a izbori traju 60 dana. Prva sednica se saziva najkasnije 30 dana posle proglašenja rezultata, a mandat se potvrđuje potvrđivanjem dve trećine poslanika."}
+{"id": "doc_script-01", "cat": "doc_script", "ok": true, "why": [], "response": "Народну скупштину чине 250 народних посланика."}
+{"id": "doc_script-02", "cat": "doc_script", "ok": false, "why": ["missing ćiriličko pismo"], "response": "У Републици Србији у службеној употреби су српски језик и ћирилично писмо."}
+{"id": "txt_cyr-01", "cat": "txt_cyr", "ok": true, "why": [], "response": "2026-118"}
+{"id": "txt_cyr-02", "cat": "txt_cyr", "ok": true, "why": [], "response": "Decembra"}
+{"id": "txt_cyr-03", "cat": "txt_cyr", "ok": true, "why": [], "response": "U utorak"}
+{"id": "txt_cyr-04", "cat": "txt_cyr", "ok": true, "why": [], "response": "Četrdeset minuta"}
+{"id": "txt_cyr-05", "cat": "txt_cyr", "ok": true, "why": [], "response": "Na petnaest minuta."}
+{"id": "txt_cyr-06", "cat": "txt_cyr", "ok": true, "why": [], "response": "ЉУБОVIЈА и околна села"}
+{"id": "txt_lat-01", "cat": "txt_lat", "ok": true, "why": [], "response": "2026-118"}
+{"id": "txt_lat-02", "cat": "txt_lat", "ok": true, "why": [], "response": "Decembra"}
+{"id": "txt_lat-03", "cat": "txt_lat", "ok": true, "why": [], "response": "U utorak"}
+{"id": "txt_lat-04", "cat": "txt_lat", "ok": true, "why": [], "response": "Kašnjenje je iznosilo oko četrdeset minuta."}
+{"id": "txt_lat-05", "cat": "txt_lat", "ok": true, "why": [], "response": "Na petnaest minuta."}
+{"id": "txt_lat-06", "cat": "txt_lat", "ok": false, "why": ["missing ljubovij"], "response": "Ljubiđa i okolna sela"}

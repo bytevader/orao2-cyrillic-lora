@@ -1,0 +1,23 @@
+# environments, caches, model downloads
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv*/
+.hf-home/
+.pip-cache/
+
+# model weights (the 60 MB adapter belongs on Hugging Face, not in git)
+*.safetensors
+
+# results: keep only the Orao2 LoRA runs quoted in the docs
+results/*
+!results/lora/
+results/lora/*
+!results/lora/orao2_*/
+results/lora/*/README.md
+leaderboard/_smoke/
+
+# local working files
+data/cyr_sft_pilot/
+data/docs_raw/
+docs/linkedin/

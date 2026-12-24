@@ -1,0 +1,11 @@
+model procesaur/Orao2 (base)
+
+facts: 6/8
+json: 4/7
+mcq_arc: 27/30
+mcq_oz: 20/30
+pravopis: 3/7
+script: 3/6
+summary: 4/4
+text_qa: 9/9
+ALL: 76/101

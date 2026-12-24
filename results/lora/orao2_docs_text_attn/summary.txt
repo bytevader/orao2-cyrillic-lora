@@ -1,0 +1,10 @@
+model procesaur/Orao2 + adapter results/lora/orao2_attn
+
+doc_json: 3/3
+doc_qa: 6/8
+doc_script: 2/2
+doc_sum: 0/2
+doc_unans: 4/4
+txt_cyr: 6/6
+txt_lat: 6/6
+ALL: 27/31

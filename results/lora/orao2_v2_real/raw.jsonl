@@ -1,0 +1,101 @@
+{"id": "json-01", "cat": "json", "ok": false, "why": ["missing key 'zanimanje'"], "response": "```json\n{\n  \"ime\": \"Marko Petrović\",\n  \"godine\": 34,\n  \"grad\": \"Niš\",\n  \"zvanje\": \"inženjer\"\n}\n```"}
+{"id": "json-02", "cat": "json", "ok": false, "why": ["missing key 'iznos'"], "response": "```json\n{\n  \"broj_racuna\": \"2024-0178\",\n  \"datum\": \"2024-03-15\",\n  \"kupac\": \"Dunav doo\",\n  \"nosilac\": \"12.450,50\"\n}\n```"}
+{"id": "json-03", "cat": "json", "ok": true, "why": [], "response": "```json\n{\n  \"ime\": \"Jelena Nikolić\",\n  \"datum_rodjenja\": \"1990-05-03\",\n  \"mesto\": \"Kragujevac\"\n}\n```"}
+{"id": "json-04", "cat": "json", "ok": false, "why": ["missing key 'dolazak'", "za='Pogodrica' (want 'Podgorica')"], "response": "```json\n{\n  \"let\": \"JU 342\",\n  \"polazak\": \"14:35\",\n  \"dolaženje\": \"15:25\",\n  \"iz\": \"Beograd\",\n  \"za\": \"Pogodrica\"\n}\n```"}
+{"id": "json-05", "cat": "json", "ok": true, "why": [], "response": "```json\n{\n  \"jaja\": 3,\n  \"brasno_g\": 250,\n  \"mleko_dl\": 5\n}\n```"}
+{"id": "json-06", "cat": "json", "ok": true, "why": [], "response": "{\n  \"jela\": [\"čorba\", \"sarma\", \"palačinke\"],\n  \"cena\": 1200\n}"}
+{"id": "json-07", "cat": "json", "ok": true, "why": [], "response": "{\"deca\": 0, \"braca\": 2, \"sestre\": 1}"}
+{"id": "text_qa-01", "cat": "text_qa", "ok": true, "why": [], "response": "Tesla je rođen u selu Smiljan, u tadašnjoj Austrijskoj carevini."}
+{"id": "text_qa-02", "cat": "text_qa", "ok": true, "why": [], "response": "1884. godine"}
+{"id": "text_qa-03", "cat": "text_qa", "ok": true, "why": [], "response": "Tekst to ne kaže."}
+{"id": "text_qa-04", "cat": "text_qa", "ok": true, "why": [], "response": "Biblioteka ima 3.500 članova."}
+{"id": "text_qa-05", "cat": "text_qa", "ok": true, "why": [], "response": "Do 14 časova."}
+{"id": "text_qa-06", "cat": "text_qa", "ok": true, "why": [], "response": "Tekst to ne kaže."}
+{"id": "text_qa-07", "cat": "text_qa", "ok": true, "why": [], "response": "4.100 dinara"}
+{"id": "text_qa-08", "cat": "text_qa", "ok": true, "why": [], "response": "Tekst to ne kaže."}
+{"id": "text_qa-09", "cat": "text_qa", "ok": true, "why": [], "response": "Tekst ne kaže koliko košta karta za dete."}
+{"id": "script-01", "cat": "script", "ok": true, "why": [], "response": "Дунав је најдужа река у Европи и један од најважнијих водотокова који обилно храни низ плавања од изворе у Немачкој до ушћа у Црно море код Румуније и Румуније."}
+{"id": "script-02", "cat": "script", "ok": true, "why": [], "response": "Beograd"}
+{"id": "script-03", "cat": "script", "ok": true, "why": [], "response": "У седмици има седам дана."}
+{"id": "script-04", "cat": "script", "ok": true, "why": [], "response": "Dunav"}
+{"id": "script-05", "cat": "script", "ok": true, "why": [], "response": "Добро јутро, како сте?"}
+{"id": "script-06", "cat": "script", "ok": true, "why": [], "response": "Dobar dan, ja sam student."}
+{"id": "pravopis-01", "cat": "pravopis", "ok": false, "why": ["missing ne mogu", "contains wrong form 'nemogu'"], "response": "Nemogu da dođem sutra."}
+{"id": "pravopis-02", "cat": "pravopis", "ok": false, "why": ["missing ne mogu"], "response": "Sutra ću ići kod lekara, jer me boli glava i nemam šta da radim."}
+{"id": "pravopis-03", "cat": "pravopis", "ok": true, "why": [], "response": "Čekam te ispred škole u četiri."}
+{"id": "pravopis-04", "cat": "pravopis", "ok": false, "why": ["missing dođem", "contains wrong form 'dodjem'"], "response": "Mnogo ću se potruditi da dodjem u četvrtak."}
+{"id": "pravopis-05", "cat": "pravopis", "ok": false, "why": ["missing ne može", "contains wrong form 'nemože'"], "response": "Nije mi jasno zašto se on ne javlja, a nemože ni da objasni."}
+{"id": "pravopis-06", "cat": "pravopis", "ok": true, "why": [], "response": "Đoko je došao sa đacima iz Čačka."}
+{"id": "pravopis-07", "cat": "pravopis", "ok": false, "why": ["missing nađem"], "response": "Ne smem da zakasnim, ali ne mogu da dam ključeve."}
+{"id": "facts-01", "cat": "facts", "ok": true, "why": [], "response": "Beograd"}
+{"id": "facts-02", "cat": "facts", "ok": true, "why": [], "response": "Dinar"}
+{"id": "facts-03", "cat": "facts", "ok": true, "why": [], "response": "Ivo Andrić"}
+{"id": "facts-04", "cat": "facts", "ok": true, "why": [], "response": "Sava se uliva u Dunav kod Beograda."}
+{"id": "facts-05", "cat": "facts", "ok": true, "why": [], "response": "U Naissusu, današnjem Nišu."}
+{"id": "facts-06", "cat": "facts", "ok": true, "why": [], "response": "Z Nemanja"}
+{"id": "facts-07", "cat": "facts", "ok": true, "why": [], "response": "Kosovska bitka je vođena 1389. godine."}
+{"id": "facts-08", "cat": "facts", "ok": true, "why": [], "response": "Novak Đoković"}
+{"id": "summary-01", "cat": "summary", "ok": true, "why": [], "response": "Nikola Tesla je rođen 1856. u Smiljanu, školovao se u Austriji, a zatim radio u SAD. Poznat je po radu na naizmeničnoj struji i bežičnom prenosu energije."}
+{"id": "summary-02", "cat": "summary", "ok": true, "why": [], "response": "Dunav je druga najduža evropska reka, duga 2.850 km, izvire u Nemačkoj, protiče kroz deset zemalja i uliva se u Crno more."}
+{"id": "summary-03", "cat": "summary", "ok": true, "why": [], "response": "Učenici osmog razreda iz Kragujevca osvojili su prvo mesto na državnom takmičenju iz matematike, a nagrada im je putovanje na međunarodno takmičenje u Beču."}
+{"id": "summary-04", "cat": "summary", "ok": true, "why": [], "response": "Voz Beograd-Bar polazi u 21:10, putovanje traje oko 11 sati, karte koštaju od 2.800 do 4.100 dinara, deca do pet godina putuju besplatno, a subotom zbog radova putovanje može da potraje sat vremena duže."}
+{"id": "arc-Mercury_409085", "cat": "mcq_arc", "ok": true, "why": [], "response": "A"}
+{"id": "arc-Mercury_SC_402029", "cat": "mcq_arc", "ok": true, "why": [], "response": "D"}
+{"id": "arc-Mercury_SC_413240", "cat": "mcq_arc", "ok": true, "why": [], "response": "A"}
+{"id": "arc-Mercury_409647", "cat": "mcq_arc", "ok": true, "why": [], "response": "D"}
+{"id": "arc-Mercury_7215845", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-AIMS_2008_8_6", "cat": "mcq_arc", "ok": true, "why": [], "response": "B"}
+{"id": "arc-Mercury_7137165", "cat": "mcq_arc", "ok": true, "why": [], "response": "A"}
+{"id": "arc-Mercury_7180810", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-Mercury_7223370", "cat": "mcq_arc", "ok": true, "why": [], "response": "D"}
+{"id": "arc-Mercury_7234308", "cat": "mcq_arc", "ok": false, "why": ["picked D (gold A)"], "response": "D"}
+{"id": "arc-TIMSS_2003_8_pg80", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-AKDE&ED_2008_4_25", "cat": "mcq_arc", "ok": true, "why": [], "response": "A"}
+{"id": "arc-Mercury_SC_400392", "cat": "mcq_arc", "ok": false, "why": ["picked A (gold C)"], "response": "A"}
+{"id": "arc-Mercury_7024290", "cat": "mcq_arc", "ok": true, "why": [], "response": "B"}
+{"id": "arc-Mercury_7038833", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-TAKS_2009_5_36", "cat": "mcq_arc", "ok": true, "why": [], "response": "A"}
+{"id": "arc-Mercury_414352", "cat": "mcq_arc", "ok": true, "why": [], "response": "A"}
+{"id": "arc-Mercury_SC_402612", "cat": "mcq_arc", "ok": true, "why": [], "response": "D"}
+{"id": "arc-Mercury_SC_413624", "cat": "mcq_arc", "ok": true, "why": [], "response": "B"}
+{"id": "arc-Mercury_400687", "cat": "mcq_arc", "ok": true, "why": [], "response": "B"}
+{"id": "arc-MCAS_2003_8_29", "cat": "mcq_arc", "ok": true, "why": [], "response": "B"}
+{"id": "arc-Mercury_184205", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-Mercury_403907", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-Mercury_7141610", "cat": "mcq_arc", "ok": true, "why": [], "response": "B"}
+{"id": "arc-MDSA_2008_8_20", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-MCAS_2013_5_29411", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-Mercury_405947", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-Mercury_SC_402994", "cat": "mcq_arc", "ok": true, "why": [], "response": "C"}
+{"id": "arc-NCEOGA_2013_8_5", "cat": "mcq_arc", "ok": true, "why": [], "response": "A"}
+{"id": "arc-Mercury_SC_401116", "cat": "mcq_arc", "ok": true, "why": [], "response": "B"}
+{"id": "oz-0276", "cat": "mcq_oz", "ok": true, "why": [], "response": "C"}
+{"id": "oz-0844", "cat": "mcq_oz", "ok": false, "why": ["picked C (gold D)"], "response": "C"}
+{"id": "oz-0569", "cat": "mcq_oz", "ok": true, "why": [], "response": "D"}
+{"id": "oz-0064", "cat": "mcq_oz", "ok": false, "why": ["picked E (gold D)"], "response": "E"}
+{"id": "oz-0660", "cat": "mcq_oz", "ok": true, "why": [], "response": "E"}
+{"id": "oz-0309", "cat": "mcq_oz", "ok": false, "why": ["picked B (gold C)"], "response": "B"}
+{"id": "oz-0492", "cat": "mcq_oz", "ok": false, "why": ["picked A (gold D)"], "response": "A"}
+{"id": "oz-0870", "cat": "mcq_oz", "ok": true, "why": [], "response": "E"}
+{"id": "oz-0363", "cat": "mcq_oz", "ok": true, "why": [], "response": "B"}
+{"id": "oz-0272", "cat": "mcq_oz", "ok": false, "why": ["picked A (gold E)"], "response": "A"}
+{"id": "oz-0255", "cat": "mcq_oz", "ok": true, "why": [], "response": "E"}
+{"id": "oz-0671", "cat": "mcq_oz", "ok": true, "why": [], "response": "E"}
+{"id": "oz-0955", "cat": "mcq_oz", "ok": true, "why": [], "response": "E"}
+{"id": "oz-0204", "cat": "mcq_oz", "ok": false, "why": ["picked C (gold B)"], "response": "C"}
+{"id": "oz-0464", "cat": "mcq_oz", "ok": false, "why": ["picked B (gold A)"], "response": "B"}
+{"id": "oz-0897", "cat": "mcq_oz", "ok": true, "why": [], "response": "D"}
+{"id": "oz-0542", "cat": "mcq_oz", "ok": true, "why": [], "response": "D"}
+{"id": "oz-0681", "cat": "mcq_oz", "ok": true, "why": [], "response": "B"}
+{"id": "oz-0019", "cat": "mcq_oz", "ok": true, "why": [], "response": "B"}
+{"id": "oz-0964", "cat": "mcq_oz", "ok": true, "why": [], "response": "D"}
+{"id": "oz-0520", "cat": "mcq_oz", "ok": true, "why": [], "response": "E"}
+{"id": "oz-0072", "cat": "mcq_oz", "ok": false, "why": ["picked C (gold D)"], "response": "C"}
+{"id": "oz-0005", "cat": "mcq_oz", "ok": false, "why": ["picked A (gold E)"], "response": "A"}
+{"id": "oz-0341", "cat": "mcq_oz", "ok": true, "why": [], "response": "C"}
+{"id": "oz-0147", "cat": "mcq_oz", "ok": true, "why": [], "response": "E"}
+{"id": "oz-0727", "cat": "mcq_oz", "ok": true, "why": [], "response": "A"}
+{"id": "oz-0484", "cat": "mcq_oz", "ok": true, "why": [], "response": "E"}
+{"id": "oz-0673", "cat": "mcq_oz", "ok": false, "why": ["picked A (gold C)"], "response": "A"}
+{"id": "oz-0386", "cat": "mcq_oz", "ok": true, "why": [], "response": "B"}
+{"id": "oz-0171", "cat": "mcq_oz", "ok": false, "why": ["picked D (gold E)"], "response": "D"}

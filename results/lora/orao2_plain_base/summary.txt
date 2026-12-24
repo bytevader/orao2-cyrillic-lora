@@ -1,0 +1,5 @@
+model procesaur/Orao2 (base)
+
+dev_req_cyr: 0/101
+dev_req_lat: 114/114
+ALL: 114/215

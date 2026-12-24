@@ -1,0 +1,11 @@
+model procesaur/Orao2 + adapter results/lora/orao2_v2
+
+facts: 8/8
+json: 4/7
+mcq_arc: 28/30
+mcq_oz: 19/30
+pravopis: 2/7
+script: 6/6
+summary: 4/4
+text_qa: 9/9
+ALL: 80/101

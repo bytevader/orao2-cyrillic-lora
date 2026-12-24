@@ -1,0 +1,215 @@
+{"id": "cyrdev-000", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (39/39 Latin letters)"], "response": "Dunav kao plovni put i zaštita životne sredine"}
+{"id": "cyrdev-001", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Dunavski plovni put i međunarodna saradnja"}
+{"id": "cyrdev-002", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Dunav kao plovni put i međunarodna saradnja"}
+{"id": "cyrdev-003", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (33/33 Latin letters)"], "response": "Dunav, plovni put, međunarodna saradnja"}
+{"id": "cyrdev-004", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Dunav, plovni put, međunarodna saradnja"}
+{"id": "cyrdev-005", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Dunav, plovni put, zaštita životne sredine"}
+{"id": "cyrdev-006", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (133/133 Latin letters)"], "response": "Kolo je široko rasprostranjena narodna igra na Balkanu, koja se pleše u krugu uz muziku i predstavlja važan deo kulturnog identiteta i nematerijalnog nasleđa."}
+{"id": "cyrdev-007", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kolo je široko rasprostranjena narodna igra na Balkanu, koja se pleše u krugu uz narodnu muziku i predstavlja važan deo kulturnog identiteta i nematerijalnog nasleđa."}
+{"id": "cyrdev-008", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (177/177 Latin letters)"], "response": "Kolo je široko rasprostranjena narodna igra na Balkanu, koja se pleše u zatvorenom krugu uz narodnu muziku i predstavlja važan deo kulturnog identiteta i nematerijalnog nasleđa Srba, Makedonaca, Bugara i Rumuna."}
+{"id": "cyrdev-009", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kolo je široko rasprostranjena narodna igra na Balkanu, koja se pleše u krugu uz muziku i ima različite oblike i običaje u zavisnosti od kraja i zajednice."}
+{"id": "cyrdev-010", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (28/28 Latin letters)"], "response": "Kolo kao narodno nasleđe Balkana"}
+{"id": "cyrdev-011", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kolo kao kulturno nasleđe Balkana"}
+{"id": "cyrdev-012", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kolo kao kulturno nasleđe Balkana"}
+{"id": "cyrdev-013", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (28/28 Latin letters)"], "response": "Kolo kao narodno nasleđe Balkana"}
+{"id": "cyrdev-014", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (32/32 Latin letters)"], "response": "Kolo, narodna igra, kulturni identitet"}
+{"id": "cyrdev-015", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kolo, narodna igra, kulturno nasleđe"}
+{"id": "cyrdev-016", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (49/49 Latin letters)"], "response": "Zaštita životne sredine u Srbiji i međunarodnim okvirima"}
+{"id": "cyrdev-017", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Zaštita životne sredine u Srbiji i međunarodnim okvirima"}
+{"id": "cyrdev-018", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (28/28 Latin letters)"], "response": "Zaštita životne sredine u Srbiji"}
+{"id": "cyrdev-019", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (38/38 Latin letters)"], "response": "životna sredina, zagađenje, prirodni resursi"}
+{"id": "cyrdev-020", "cat": "dev_req_lat", "ok": true, "why": [], "response": "životna sredina, zagađenje, međunarodni sporazumi"}
+{"id": "cyrdev-021", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (50/50 Latin letters)"], "response": "životna sredina, zagađenje, Zakon o zaštiti životne sredine"}
+{"id": "cyrdev-022", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (150/150 Latin letters)"], "response": "Kupovina namirnica je svakodnevna aktivnost koja uključuje izbor, poređenje i kupovinu hrane i robe široke potrošnje, kako u fizičkim prodavnicama, tako i putem onlajn platformi."}
+{"id": "cyrdev-023", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kupovina namirnica je svakodnevna aktivnost koja obuhvata izbor, upoređivanje i plaćanje hrane i robe široke potrošnje, a njena organizacija utiče na efikasnost potrošnje i zadovoljstvo kupaca, dok savremeni uslovi uključuju i onlajn naručivanje sa isporukom."}
+{"id": "cyrdev-024", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (166/166 Latin letters)"], "response": "Kupovina namirnica predstavlja svakodnevnu aktivnost kojom potrošači nabavljaju hranu i robu široke potrošnje, a njen proces i organizacija utiču na efikasnost potrošnje i zadovoljstvo kupaca."}
+{"id": "cyrdev-025", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (33/33 Latin letters)"], "response": "Kupovina namirnica u savremenom svetu"}
+{"id": "cyrdev-026", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kupovina namirnica i savremeni trendovi u potrošnji"}
+{"id": "cyrdev-027", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kupovina namirnica u savremenom svetu"}
+{"id": "cyrdev-028", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (43/43 Latin letters)"], "response": "Kupovina namirnica, izbor robe, onlajn naručivanje"}
+{"id": "cyrdev-029", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (21/29 Cyrillic letters)"], "response": "kupovina, намирнице, организација"}
+{"id": "cyrdev-030", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Куповина намирница, избор робе, онлајн наручивање"}
+{"id": "cyrdev-031", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (85/85 Latin letters)"], "response": "Primetio sam da voda ima čudan miris i da je mutna, pa treba da pozovem vodovodnu službu i nešto promenim."}
+{"id": "cyrdev-032", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (85/85 Cyrillic letters)"], "response": "„Вода има чудан мирис, последњих дана је мутна и таложи се, па треба да позовем водоводну и нешто променим.\""}
+{"id": "cyrdev-033", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "„Знаш ли шта, баш сам стајао поред славине кад сам приметио да вода има чудан мирис, мислим да је време да позовемо водоводњу и нешто променимо."}
+{"id": "cyrdev-034", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (21/21 Latin letters)"], "response": "Neujednačena voda u kući"}
+{"id": "cyrdev-035", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Mutna voda i čudan miris"}
+{"id": "cyrdev-036", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Mutna voda i čudan miris"}
+{"id": "cyrdev-037", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Нечиста вода у славини"}
+{"id": "cyrdev-038", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (18/18 Latin letters)"], "response": "voda, vodovodnja, dete"}
+{"id": "cyrdev-039", "cat": "dev_req_lat", "ok": true, "why": [], "response": "voda, vodovodna služba, dete"}
+{"id": "cyrdev-040", "cat": "dev_req_lat", "ok": true, "why": [], "response": "voda, vodovodnja, dete"}
+{"id": "cyrdev-041", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (101/101 Latin letters)"], "response": "Snaga društva zavisi od ulaganja u odbranu, ekonomiju i obrazovanje građana, što je ključno za njegov opstanak i napredak."}
+{"id": "cyrdev-042", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Snaga društva zavisi od ulaganja u odbranu, ekonomiju i obrazovanje građana."}
+{"id": "cyrdev-043", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Снага је неопходна за опстанак и напредак друштва, а државе је јачају кроз улагања у одбрану, економију и образовање грађана."}
+{"id": "cyrdev-044", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (34/34 Latin letters)"], "response": "Snaga nacije kroz odbranu i obrazovanje"}
+{"id": "cyrdev-045", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Snaga nacije: Ključni faktor za opstanak i napredak društva"}
+{"id": "cyrdev-046", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (52/52 Latin letters)"], "response": "Snaga nacije: ulaganja u odbranu, ekonomiju i zdravlje građana"}
+{"id": "cyrdev-047", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (29/29 Latin letters)"], "response": "snaga, opstanak, strateški položaj"}
+{"id": "cyrdev-048", "cat": "dev_req_lat", "ok": true, "why": [], "response": "snaga, društvo, strateški položaj"}
+{"id": "cyrdev-049", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (37/37 Latin letters)"], "response": "Bankarski sistem i osnovne funkcije banaka"}
+{"id": "cyrdev-050", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Bankаcкo poslovanje i uloga u ekonomiji"}
+{"id": "cyrdev-051", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (20/20 Latin letters)"], "response": "Banka, depoziti, krediti"}
+{"id": "cyrdev-052", "cat": "dev_req_lat", "ok": true, "why": [], "response": "plasiraju, primaju, regulišu"}
+{"id": "cyrdev-053", "cat": "dev_req_lat", "ok": true, "why": [], "response": "banke, depoziti, krediti"}
+{"id": "cyrdev-054", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (163/163 Latin letters)"], "response": "Redovno proveravajte nivo ulja i kočione tečnosti, zamenite filtere, koristite zimske gume i pazite na pritisak u gumama, a ako primetite čudan zvuk ili vibracije, odmah vodite automobil na servis."}
+{"id": "cyrdev-055", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Redovno proveravajte i zamenite ulja i filtere, koristite zimske gume i pazite na pritisak, a pri čudnim zvukovima ili vibracijama odmah vodite auto na servis."}
+{"id": "cyrdev-056", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Редовним проверама уља, кочионе течности и филтера, зимским гумама и притиском у њима, као и правовременим реаговањем на звуке и вибрације, можете значајно повећати безбедност вожње."}
+{"id": "cyrdev-057", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Redovno proveravajte nivo ulja i kočione tečnosti, zamenite filtere, koristite zimske gume i pazite na pritisak u gumama tokom zime, a ako primete čudan zvuk ili vibracije pri kretanju, odmah odvedite automobil na servis."}
+{"id": "cyrdev-058", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (31/31 Latin letters)"], "response": "Redovne provere i održavanje vozila"}
+{"id": "cyrdev-059", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (314/314 Cyrillic letters)"], "response": "Редовно проверавајте ниво уља и кочионе течности барем једном месечно. Не заборавите да замените филтере за уље и ваздух у предвиђеним интервалима које препоручује произвођач. Током зиме обавезно користите зимске гуме и пазите на притисак у гумама, јер то директно утиче на безбедност вожње. Ако чујете чудан звук или вибрације при кретању, одмах одведите аутомобил на сервис."}
+{"id": "cyrdev-060", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Redovne provere i održavanje vozila za bezbednost"}
+{"id": "cyrdev-061", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (29/29 Latin letters)"], "response": "ulja, kočione tečnosti, zimske gume"}
+{"id": "cyrdev-062", "cat": "dev_req_lat", "ok": true, "why": [], "response": "ulja, kočione tečnosti, zimske gume"}
+{"id": "cyrdev-063", "cat": "dev_req_lat", "ok": true, "why": [], "response": "ulje, kočione tečnosti, zimske gume"}
+{"id": "cyrdev-064", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (21/21 Latin letters)"], "response": "ulje, filtere, zimske gume"}
+{"id": "cyrdev-065", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (24/24 Latin letters)"], "response": "Planinari na Staroj planini"}
+{"id": "cyrdev-066", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (58/58 Cyrillic letters)"], "response": "Планинари са Бора и Зајечара посетили су Стару планину током викенда"}
+{"id": "cyrdev-067", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Planinari na Staroj planini"}
+{"id": "cyrdev-068", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (35/35 Latin letters)"], "response": "Staru planinu, revijalitaciju, planinare"}
+{"id": "cyrdev-069", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Staru planinu, revijalitacija, planinari"}
+{"id": "cyrdev-070", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (35/35 Latin letters)"], "response": "Staru planinu, revijalitacija, planinari"}
+{"id": "cyrdev-071", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Staru planinu, revijalitacija, planinari"}
+{"id": "cyrdev-072", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (151/151 Latin letters)"], "response": "Da bi se finansijski planiralo, treba pratiti prihode i rashode, odrediti fiksne troškove, podeliti preostali novac na kategorije i redovno porediti stvarno sa planiranim stanjem."}
+{"id": "cyrdev-073", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (121/121 Cyrillic letters)"], "response": "Прати приходе и расходе, одреди фиксне трошкове, подели преостали новац на категорије и редовно упоређује стварно са планираним како би уштедео."}
+{"id": "cyrdev-074", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Prati prihode i rashode, odredi fiksne troškove, podeli preostali novac na kategorije i redovno upoređuješ planirano sa stvarnim kako bi uštedeo."}
+{"id": "cyrdev-075", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Да би се финансијски план реализовао, потребно је да се запишу приходи и расходи, одреде фиксни трошкови, подели преостали новац и прати се стварно стање у односу на планирано."}
+{"id": "cyrdev-076", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (27/27 Latin letters)"], "response": "Planiraj budžet i prati rashode"}
+{"id": "cyrdev-077", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Planiranje budžeta za uštedu i kontrolu troškova"}
+{"id": "cyrdev-078", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Planiraj budžet i prati rashode mesečno"}
+{"id": "cyrdev-079", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (20/20 Latin letters)"], "response": "Prihodi, rashodi, ušteda"}
+{"id": "cyrdev-080", "cat": "dev_req_lat", "ok": true, "why": [], "response": "prihodi, rashodi, ušteda"}
+{"id": "cyrdev-081", "cat": "dev_req_lat", "ok": true, "why": [], "response": "prihodi, rashodi, ušteda"}
+{"id": "cyrdev-082", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (114/114 Latin letters)"], "response": "Čitanje knjiga svakog dana, makar i po deset minuta, razvija rečnik, koncentraciju i znanje, smanjuje stres i priprema za kvalitetan odmor."}
+{"id": "cyrdev-083", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (103/103 Cyrillic letters)"], "response": "Читање књига сваког дана, макар и десет минута, развија речник, концентрацију и знање, смањује стрес и припрема за ноћни одмор."}
+{"id": "cyrdev-084", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Reading books every day for at least ten minutes develops vocabulary, improves concentration, expands knowledge, reduces stress and prepares you for a good night's sleep."}
+{"id": "cyrdev-085", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (41/41 Latin letters)"], "response": "Čitajte knjige svakog dana makar po deset minuta."}
+{"id": "cyrdev-086", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (40/40 Cyrillic letters)"], "response": "Читајте књиге сваког дана макар по десет минута"}
+{"id": "cyrdev-087", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (41/41 Latin letters)"], "response": "Čitajte knjige svakog dana makar po deset minuta"}
+{"id": "cyrdev-088", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (18/18 Latin letters)"], "response": "knjige, rečnik, znanje"}
+{"id": "cyrdev-089", "cat": "dev_req_lat", "ok": true, "why": [], "response": "knjige, rečnik, stres"}
+{"id": "cyrdev-090", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Čitajte, knjige, dnevno"}
+{"id": "cyrdev-091", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (17/17 Latin letters)"], "response": "knjige, rečnik, stres"}
+{"id": "cyrdev-092", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (39/39 Latin letters)"], "response": "Planiraj odmor na obali sa pažnjom i uživanjem"}
+{"id": "cyrdev-093", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Planiraj letovanje na obali"}
+{"id": "cyrdev-094", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Планирај одмор на обали и уживај у сунцу и мору"}
+{"id": "cyrdev-095", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (14/14 Latin letters)"], "response": "odmor, sunce, more"}
+{"id": "cyrdev-096", "cat": "dev_req_lat", "ok": true, "why": [], "response": "odmorište, oprema, zaštita od sunca"}
+{"id": "cyrdev-097", "cat": "dev_req_lat", "ok": true, "why": [], "response": "odmor, sunce, more"}
+{"id": "cyrdev-098", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (105/105 Latin letters)"], "response": "Priprijatelj poziva drugu da dođe sledeće nedelje na ribolov na Drinu, gde će se u četiri ujutru krenuti i doneti stara pletara."}
+{"id": "cyrdev-099", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Brate, zora se diže nad Drinom, ulovio sam štuku od tri kilograma, moraš doći sledeće nedelje i doneti staru pletaru."}
+{"id": "cyrdev-100", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Brate, zora se diže nad Drinom, ulovio sam štuku od tri kilograma, moraš doći sledeće nedelje i doneti pletaru."}
+{"id": "cyrdev-101", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (28/28 Latin letters)"], "response": "Zora nad Drinom i ulovljena štuka"}
+{"id": "cyrdev-102", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Brate, zora nad Drinom i štuka od tri kilograma"}
+{"id": "cyrdev-103", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (14/14 Latin letters)"], "response": "Brate, zora, štuka"}
+{"id": "cyrdev-104", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Drina, štuka, pletara"}
+{"id": "cyrdev-105", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Drina, štuka, pletara"}
+{"id": "cyrdev-106", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (52/52 Latin letters)"], "response": "Srednjovekovni manastiri Srbije i njihova kulturna baština"}
+{"id": "cyrdev-107", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Srednjovekovni manastiri Srbije i njihova kulturna baština"}
+{"id": "cyrdev-108", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Srednjovekovni manastiri Srbije i njihova kulturna baština"}
+{"id": "cyrdev-109", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (50/50 Latin letters)"], "response": "Srednjovekovni manastiri, kulturno nasleđe, pravoslavlje"}
+{"id": "cyrdev-110", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Srednjovekovni manastiri, kulturno nasleđe, pravoslavne hramove"}
+{"id": "cyrdev-111", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Srednjovekovni manastiri, kulturno nasleđe, pravoslavlje"}
+{"id": "cyrdev-112", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (131/131 Latin letters)"], "response": "Za početak u pčelarstvu potrebno je nabaviti košnicu i osnovnu opremu zaštite, a pčele je najbolje odneriti u proleće kada cveta prvi medotvorni biljni svet."}
+{"id": "cyrdev-113", "cat": "dev_req_lat", "ok": true, "why": [], "response": "For beekeeping, you need to acquire a hive and protective equipment, start in spring, check the hive regularly, and harvest honey only when the cells are sealed with wax and the bees are calm."}
+{"id": "cyrdev-114", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Eларство захтева набавку кошнице и опреме, однеривање пчела у пролеће, редовно проверавање и бербу меда тек када је ћелија затворена воском."}
+{"id": "cyrdev-115", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Za uspešno pčelarstvo potrebno je nabaviti košnicu i opremu, odneriti pčele u proleće, redovno proveravati košnicu i beriti med kada su ćelije zatvorene voskom."}
+{"id": "cyrdev-116", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (26/26 Latin letters)"], "response": "Osnove pčelarstva i berba meda"}
+{"id": "cyrdev-117", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (31/32 Cyrillic letters)"], "response": "Eларство: како почети и шта је потребно"}
+{"id": "cyrdev-118", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Osnove pčelarstva i berbe meda"}
+{"id": "cyrdev-119", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (15/15 Latin letters)"], "response": "košnica, pčele, med"}
+{"id": "cyrdev-120", "cat": "dev_req_lat", "ok": true, "why": [], "response": "košnica, pčele, med"}
+{"id": "cyrdev-121", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (15/15 Latin letters)"], "response": "košnica, pčele, med"}
+{"id": "cyrdev-122", "cat": "dev_req_lat", "ok": true, "why": [], "response": "košnica, pčele, med"}
+{"id": "cyrdev-123", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (114/114 Latin letters)"], "response": "Razmišljam o veličini i tajnovitosti Sunčevog sistema i tome koliko smo mi mali i neupadljivi u poređenju sa svemirskim prostranstvom."}
+{"id": "cyrdev-124", "cat": "dev_req_lat", "ok": true, "why": [], "response": "I though I was thinking about our solar system and how vast and mysterious it all is, even our small Earth looks insignificant next to Jupiter, yet we are all here together, and I have no idea what it would be like if someone from another system observed us, we would probably be completely unnoticeable, and I owe it all to the Sun for keeping us together in this cold cosmic space."}
+{"id": "cyrdev-125", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Razmišljanje o veličini i tajnovitosti Sunčevog sistema i našem mestu u njemu, uz zahvalnost Suncu za život."}
+{"id": "cyrdev-126", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (44/44 Latin letters)"], "response": "Ogromnost Sunčevog sistema i naša mala uloga u njemu"}
+{"id": "cyrdev-127", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (36/36 Cyrillic letters)"], "response": "Огромност и тајновитост Сунчевог система"}
+{"id": "cyrdev-128", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Огромност и тајновитост Сунчевог система"}
+{"id": "cyrdev-129", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Ogromnost i tajnovitost Sunčevog sistema"}
+{"id": "cyrdev-130", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (49/49 Latin letters)"], "response": "Sunčev sistem, kosmički prostor, vanzemaljski posmatrači"}
+{"id": "cyrdev-131", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Sunčev sistem, Jupiter, Sunce"}
+{"id": "cyrdev-132", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (24/24 Latin letters)"], "response": "Sunčev sistem, Jupiter, Suncu"}
+{"id": "cyrdev-133", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Sunčev sistem, Jupiter, Sunce"}
+{"id": "cyrdev-134", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (38/38 Latin letters)"], "response": "Vitaminska kampanja Ministarstva zdravlja"}
+{"id": "cyrdev-135", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Vitaminska kampanja Ministarstva zdravlja"}
+{"id": "cyrdev-136", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (38/38 Latin letters)"], "response": "vitamini, mikronutrijenti, samodoktriranje"}
+{"id": "cyrdev-137", "cat": "dev_req_lat", "ok": true, "why": [], "response": "vitamina, mikroelementima, samodoktriranje"}
+{"id": "cyrdev-138", "cat": "dev_req_lat", "ok": true, "why": [], "response": "vitamina, mikroelementima, samodoktriranje"}
+{"id": "cyrdev-139", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (33/33 Latin letters)"], "response": "vitamini, suplementi, samodoktriranje"}
+{"id": "cyrdev-140", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (224/224 Latin letters)"], "response": "Tradicionalna slava je srpski zastupnički običaj koji se slavi u čast svetitelja, a obuhvata okupljanje porodice, svečanu trpezu, paljenje sveće i obrednu sečenicu, nasleđujući se od kolena i predstavljajući važan deo duhovnog i kulturnog identiteta srpskog naroda."}
+{"id": "cyrdev-141", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Tradicionalna slava je srpski porodični i duhovni običaj koji se nasleduje kroz generacije i predstavlja važan deo kulturnog identiteta."}
+{"id": "cyrdev-142", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Традиционална слава је заступнички обичај у српској култури током којег се породица или род бави одређеном заштитом светитеља и сећа на њен комеморациони дан током године."}
+{"id": "cyrdev-143", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (40/40 Latin letters)"], "response": "Slava kao deo porodičnog i duhovnog identiteta"}
+{"id": "cyrdev-144", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Slava kao porodični i duhovni identitet"}
+{"id": "cyrdev-145", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Slava kao porodični i duhovni običaj u srpskoj kulturi"}
+{"id": "cyrdev-146", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (38/38 Latin letters)"], "response": "tradicionalna slava, krsna slava, krsna slava"}
+{"id": "cyrdev-147", "cat": "dev_req_lat", "ok": true, "why": [], "response": "tradicionalna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava,"}
+{"id": "cyrdev-148", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (408/408 Latin letters)"], "response": "tradicionalna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava, krsna slava,"}
+{"id": "cyrdev-149", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (46/46 Latin letters)"], "response": "To je bila sjajna predstava, a glumci su bili izvanredni."}
+{"id": "cyrdev-150", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Theater is a form of performing art, live performance, or a place where such performances take place."}
+{"id": "cyrdev-151", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (145/145 Latin letters)"], "response": "Internet funkcioniše tako što računari razmenjuju podatke preko mreže kablova i bežičnih signala, a ti podaci se organizuju u pakete koji putuju od jednog uređaja do drugog."}
+{"id": "cyrdev-152", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Internet функционише тако што се подаци преносе између рачунара помоћу мреже каблова и бежичних сигнала."}
+{"id": "cyrdev-153", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (47/47 Latin letters)"], "response": "More i leto su savršena kombinacija za odmor i opuštanje!"}
+{"id": "cyrdev-154", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (28/28 Cyrillic letters)"], "response": "Празник је почео, а ти си већ на мору."}
+{"id": "cyrdev-155", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Празник је почео, а море чека."}
+{"id": "cyrdev-156", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (65/65 Latin letters)"], "response": "Ušteda energije je prvi korak ka efikasnijem korišćenju obnovljivih izvora."}
+{"id": "cyrdev-157", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Investing in renewable energy sources is a good way to reduce your carbon footprint."}
+{"id": "cyrdev-158", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Ušteda energije i smanjenje potrošnje su ključni za održivi razvoj i zaštitu životne sredine."}
+{"id": "cyrdev-159", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (40/40 Latin letters)"], "response": "Kuvaj čorbu, ona je topla i prijatna za dušu i telo."}
+{"id": "cyrdev-160", "cat": "dev_req_lat", "ok": true, "why": [], "response": "I love cooking soup."}
+{"id": "cyrdev-161", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kuvaj čorbu, ona je topla i prijatna za dušu i telo."}
+{"id": "cyrdev-162", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (72/72 Latin letters)"], "response": "Pametni telefoni su postali deo našeg života, ali treba ih koristiti mudro i odgovorno."}
+{"id": "cyrdev-163", "cat": "dev_req_lat", "ok": false, "why": ["1 words < 2"], "response": "Smartphones"}
+{"id": "cyrdev-164", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Pametni telefoni su postali deo našeg života, ali treba ih koristiti mudro."}
+{"id": "cyrdev-165", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (84/84 Latin letters)"], "response": "Uvek proverite prognozu na više izvora i budite spremni za promene, jer vreme se može naglo promeniti."}
+{"id": "cyrdev-166", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Always check the weather forecast before you go out."}
+{"id": "cyrdev-167", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Uvek proveri prognozu na više izvora i ne planiraj važne aktivnosti samo na osnovu jednog upozorenja."}
+{"id": "cyrdev-168", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (109/109 Latin letters)"], "response": "Zdravo, prijatelju! Vojvodina je srce Srbije, a njena poljoprivreda je ponos i bogatstvo koje nas povezuje sa prirodom i tradicijom."}
+{"id": "cyrdev-169", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Agriculture in Vojvodina"}
+{"id": "cyrdev-170", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Zdravo, prijatelju! Vojvodina je srce Srbije, a njena poljoprivreda je ponos i bogatstvo. Od pšenice i kukuruza do voća i povrća, sve je tu u izobilju. Hvala na podršci i zajedničkom radu na polju!"}
+{"id": "cyrdev-171", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (74/74 Latin letters)"], "response": "Jesen u šumi je kao slika u boji, sa lišćem koje se menja i pada, a vazduh je pun mirisa i tišine."}
+{"id": "cyrdev-172", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Jesen u šumi."}
+{"id": "cyrdev-173", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (92/92 Latin letters)"], "response": "Smanji potrošnju energije tako što ćeš koristiti energetski efikasne uređaje i smanjiti upotrebu plastike."}
+{"id": "cyrdev-174", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (136/136 Cyrillic letters)"], "response": "„У Србији је неопходно да се повећа свест о значају заштите животне средине, као и да се повећа учешће грађана у активностима које доприносе заштити животне средине."}
+{"id": "cyrdev-175", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Recikliraj papir i plastiku kako bi smanjio otpad i zaštitio prirodu."}
+{"id": "cyrdev-176", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (131/131 Latin letters)"], "response": "Planiranje budžeta je proces određivanja prihoda i rashoda za određeni period, kako bi se osigurala finansijska stabilnost i efikasno korišćenje resursa."}
+{"id": "cyrdev-177", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Planiranje budžeta je proces utvrđivanja prihoda i rashoda za određeni period."}
+{"id": "cyrdev-178", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (117/117 Latin letters)"], "response": "Ako želiš da sačuvaš autentičnost i da se povežeš sa lokalnim stanovništvom, nauči nekoliko reči na njihovom jeziku i koristi ih u razgovoru."}
+{"id": "cyrdev-179", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (53/53 Cyrillic letters)"], "response": "„Ако је неко од вас у стању да свира, нека свира, а ако не, нека се научи.\""}
+{"id": "cyrdev-180", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (102/102 Latin letters)"], "response": "Ako je pijaca u malom gradu, najbolje je da se fokusirate na lokalne proizvode i da ih promovišete kao unikatne i autentične."}
+{"id": "cyrdev-181", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Try to find a local market or a farmer's market to buy fresh produce."}
+{"id": "cyrdev-182", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Poseti pijacu u ranim jutarnjim satima kako bi izbegao gužve i dobio najbolje cene."}
+{"id": "cyrdev-183", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (92/92 Latin letters)"], "response": "Planiraj unapred i ostavi dovoljno vremena za pripremu kako bi se praznik odvijao bez stresa i sa više radosti."}
+{"id": "cyrdev-184", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (85/85 Cyrillic letters)"], "response": "Ако не желите да се бавите планирањем рођенданске прославе, можете да користите услуге организатора."}
+{"id": "cyrdev-185", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "Ако је рођенданска прослава у ресторану, не заборавите да се унапред резервишете сто."}
+{"id": "cyrdev-186", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (139/139 Latin letters)"], "response": "Redovno održavanje automobila omogućava njegovu dugotrajnu upotrebu i sigurnost na putu. Negovanje vozila uključuje proveru ulja, guma i drugih važnih komponenti."}
+{"id": "cyrdev-187", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Regular maintenance of the vehicle is necessary to ensure its safe and efficient operation. Neglecting regular maintenance can lead to costly repairs and potential safety hazards."}
+{"id": "cyrdev-188", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Redovno održavanje automobila je važno za njegovu sigurnost i dugovečnost. Negovanje vozila pomaže u smanjenju troškova za popravku i produžava njegov radni vek."}
+{"id": "cyrdev-189", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (125/125 Latin letters)"], "response": "Kovač je zanatlija koji pravi predmete od metala, kao što su noževi, alati ili ukrasi. On zagreva metal u peći, a zatim ga oblikuje čekićem i drugim alatima."}
+{"id": "cyrdev-190", "cat": "dev_req_lat", "ok": true, "why": [], "response": "A blacksmith is a person who creates objects from wrought iron or steel by forging the metal."}
+{"id": "cyrdev-191", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Kovač je zanatlija koji oblikuje gvožđe i čelik zagrevanjem i kovanjem. On pravi alate, oružje i druge predmete od metala."}
+{"id": "cyrdev-192", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (171/171 Latin letters)"], "response": "Kovači su od davnina bili neophodni za izradu alata i oružja, koristeći vatru i gvožđe da oblikuju predmete. Njihov zanat zahteva veliku veštinu, strpljenje i znanje o materijalima i tehnikama oblikovanja."}
+{"id": "cyrdev-193", "cat": "dev_req_lat", "ok": true, "why": [], "response": "The blacksmith is a traditional craft that has been practiced for centuries."}
+{"id": "cyrdev-194", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (84/84 Latin letters)"], "response": "Kovač je zanatlija koji izrađuje predmete od metala. Kovač je zanatlija koji obrađuje gvožđe i čelik."}
+{"id": "cyrdev-195", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (179/179 Latin letters)"], "response": "Obnovljivi izvori energije, kao što su sunce i vetar, predstavljaju održivu alternativu fosilnim gorivima. Njihova upotreba smanjuje emisiju gasova sa efektom staklene bašte i doprinosi zaštiti životne sredine."}
+{"id": "cyrdev-196", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (75/75 Cyrillic letters)"], "response": "Обновљиви извори енергије су они који се не исцрпљују, као што су сунце, ветар, вода и биомаса."}
+{"id": "cyrdev-197", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Obnovljivi izvori energije, poput sunca i vetra, predstavljaju održivu alternativu fosilnim gorivima jer se ne iscrpljuju i ne zagađuju životnu sredinu."}
+{"id": "cyrdev-198", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (95/95 Latin letters)"], "response": "Tradicionalna slava je važan deo srpskog kulturnog nasleđa, koji se obeležava sa posebnim poštovanjem i radošću."}
+{"id": "cyrdev-199", "cat": "dev_req_lat", "ok": false, "why": ["not Latin (73/73 Cyrillic letters)"], "response": "Традиционална слава је важан празник који обележава крсну славу породице и заједнице."}
+{"id": "cyrdev-200", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Tradicionalna slava je važan praznik koji se obeležava u čast zaštitnika porodice i zajednice. Ovaj praznik se obeležava uz posebne obrede, hranu i porodične okupljanja."}
+{"id": "cyrdev-201", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (111/111 Latin letters)"], "response": "Vodovod je mreža cevi i postrojenja koja dovodi vodu do domaćinstava, a voda za piće je čista voda koja je bezbedna za ljudsku upotrebu."}
+{"id": "cyrdev-202", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Vodovod je mreža cevi i uređaja za dovod vode, a voda za piće je voda koja je ispravna za ljudsku upotrebu."}
+{"id": "cyrdev-203", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (84/84 Latin letters)"], "response": "Uvek izdvajajte deo prihoda za hitne troškove i štednju pre nego što potrošite novac na druge stvari."}
+{"id": "cyrdev-204", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Planiraj budžet tako da imaš dovoljno novca za sve što želiš."}
+{"id": "cyrdev-205", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Planiraj budžet tako da prvo izdvojiš za svoje najvažnije potrebe, a zatim za ostale troškove."}
+{"id": "cyrdev-206", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (63/63 Latin letters)"], "response": "Vremenska prognoza je važna za planiranje dnevnih aktivnosti i putovanja."}
+{"id": "cyrdev-207", "cat": "dev_req_lat", "ok": true, "why": [], "response": "The weather forecast is a prediction of the weather conditions for a specific period of time."}
+{"id": "cyrdev-208", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Vremenska prognoza je važna za planiranje dnevnih aktivnosti i putovanja."}
+{"id": "cyrdev-209", "cat": "dev_req_cyr", "ok": true, "why": [], "response": "„Време је као вода, а човек као дрво које се у њему креће и креће се у њему.” (из песме „Време”) „Време је као вода, а човек као дрво које се у њему креће и креће се у њему.” (из песме „Време”)"}
+{"id": "cyrdev-210", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (86/86 Latin letters)"], "response": "Uvek nositeći kacigu i štiteći ruke i kolena, smanjićeš rizik od povreda i učinićeš vožnju bezbednijom."}
+{"id": "cyrdev-211", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Always wear a helmet when cycling."}
+{"id": "cyrdev-212", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (98/98 Latin letters)"], "response": "Poljoprivreda u Vojvodini je važna za proizvodnju hrane i razvoj regiona, a obuhvata različite kulture i stočarstvo."}
+{"id": "cyrdev-213", "cat": "dev_req_lat", "ok": true, "why": [], "response": "Agriculture in Vojvodina is a very important part of the economy of Vojvodina."}
+{"id": "cyrdev-214", "cat": "dev_req_cyr", "ok": false, "why": ["not Cyrillic (107/107 Latin letters)"], "response": "Poljoprivreda u Vojvodini je razvijena, a u njoj se najviše gaje žitarice, voće i povrće. Vojvodina je poznata po proizvodnji vina."}

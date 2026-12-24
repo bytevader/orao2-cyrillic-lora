@@ -1,0 +1,10 @@
+model procesaur/Orao2 (base)
+
+doc_json: 3/3
+doc_qa: 8/8
+doc_script: 0/2
+doc_sum: 2/2
+doc_unans: 4/4
+txt_cyr: 5/6
+txt_lat: 6/6
+ALL: 28/31

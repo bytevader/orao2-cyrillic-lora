@@ -1,0 +1,21 @@
+{"id": "pdfc_cyr-01", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Najkasnije u roku od 90 dana od dana utvrđivanja zakonom propisanim uslova."}
+{"id": "pdfc_cyr-02", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "15%"}
+{"id": "pdfc_cyr-03", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Skupština jedinice lokalne samouprave."}
+{"id": "pdfc_cyr-04", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Generalni sekretar Narodne skupštine je dužan da obezbedi istovremeno prevođenje."}
+{"id": "pdfc_cyr-05", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”."}
+{"id": "pdfc_cyr-06", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Član 23. i 26."}
+{"id": "pdfc_cyr-07", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Tekst ne navodi novčanu kaznu za prekršaj."}
+{"id": "pdfc_cyr-08", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "**Tekst ne kaže ko je predlagač zakona.**"}
+{"id": "pdfc_cyr-09", "cat": "pdfc_cyr", "ok": false, "why": ["missing key 'procenat'"], "response": "```json\n{\n  \"rok_dana\": 90,\n  \"percent\": 15,\n  \"brisani_clanovi\": [23, 26]\n}\n```"}
+{"id": "pdfc_cyr-10", "cat": "pdfc_cyr", "ok": true, "why": [], "response": "Zakon propisuje da se nazivi mesta i ulice na manjinskim jezicima ispisuju u naseljima gde manjinska zajednica ima najmanje 15% stanovništva, uz obavezu lokalnih vlasti da to učine u roku od 90 dana."}
+{"id": "pdfc_lat-01", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Najkasnije u roku od 90 dana od dana utvrđivanja zakonom propisanih uslova."}
+{"id": "pdfc_lat-02", "cat": "pdfc_lat", "ok": true, "why": [], "response": "15%"}
+{"id": "pdfc_lat-03", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Skupština jedinice lokalne samouprave statutom utvrđuje naseljena mesta iz stava 5."}
+{"id": "pdfc_lat-04", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Generalni sekretar Narodne skupštine je dužan da obezbedi istovremeno prevođenje usmenog izlaganja ili dokumenta na srpski jezik."}
+{"id": "pdfc_lat-05", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srbije”."}
+{"id": "pdfc_lat-06", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Članovi 23. i 26."}
+{"id": "pdfc_lat-07", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Tekst ne navodi novčanu kaznu za prekršaj."}
+{"id": "pdfc_lat-08", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Tekst ne kaže ko je predlagač zakona."}
+{"id": "pdfc_lat-09", "cat": "pdfc_lat", "ok": true, "why": [], "response": "```json\n{\n  \"rok_dana\": 90,\n  \"procenat\": 15,\n  \"brisani_clanovi\": [23, 26]\n}\n```"}
+{"id": "pdfc_lat-10", "cat": "pdfc_lat", "ok": true, "why": [], "response": "Zakon omogućava upotrebu jezika nacionalnih manjina u lokalnoj samoupravi i Narodnoj skupštini, uz rokove i uslove za primenu."}
+{"id": "pdfc_script-01", "cat": "pdfc_script", "ok": true, "why": [], "response": "Najkasnije u roku od 90 dana od dana utvrđivanja zakonom propisanim uslova."}

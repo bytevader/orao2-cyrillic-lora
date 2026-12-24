@@ -1,0 +1,5 @@
+model procesaur/Orao2 + adapter results/lora/orao2_v2
+
+dev_default_qa: 60/60
+dev_default_sum: 17/18
+ALL: 77/78

@@ -1,0 +1,6 @@
+model procesaur/Orao2 (base)
+
+pdfc_cyr: 9/10
+pdfc_lat: 10/10
+pdfc_script: 1/1
+ALL: 20/21
